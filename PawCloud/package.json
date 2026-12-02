@@ -1,0 +1,12 @@
+{
+  "name": "pawcloud",
+  "version": "1.0.0",
+  "description": "PawCloud - Sistem Manajemen Adopsi Hewan (Tugas-11 Komputasi Awan & Terdistribusi)",
+  "scripts": {
+    "start:backend": "node backend/server.js",
+    "start:frontend": "node frontend/server.js",
+    "start": "node scripts/dev.js",
+    "test": "npm --prefix backend test"
+  },
+  "license": "MIT"
+}

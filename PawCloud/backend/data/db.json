@@ -1,0 +1,116 @@
+{
+  "users": [
+    {
+      "id": "USR001",
+      "namaLengkap": "Admin Shelter",
+      "email": "admin@pawcloud.app",
+      "nomorTelepon": "081200001111",
+      "peran": "Admin Shelter",
+      "passwordHash": "1072547cace174c52240d66b68f579e6:b55741dc53ef3e25555d9ce26b0826fb31f03c65b131e18205bddc70da629df15b5e93e5b2370274b8dfc71ad4b146d3cfe8186f63d6f3d97dcb8e239364b607",
+      "createdAt": "2026-04-01T08:00:00.000Z"
+    },
+    {
+      "id": "USR002",
+      "namaLengkap": "Budi Santoso",
+      "email": "adopter@pawcloud.app",
+      "nomorTelepon": "081234567890",
+      "peran": "Calon Adopter",
+      "passwordHash": "cc235a0fdb6765ecd6f1f1a54fb9fa85:255475c1033adcfd3da5f800303e3dfb28155d20e11382ea3bd83e592812ad2ed76b69c5e549637f034998cad207459a86ed535afb12abb98525bee78301e4cb",
+      "createdAt": "2026-04-02T09:00:00.000Z"
+    }
+  ],
+  "hewan": [
+    {
+      "id": "HW001",
+      "nama": "Bella",
+      "jenis": "Kucing",
+      "usia": "1 Tahun",
+      "status": "Tersedia"
+    },
+    {
+      "id": "HW002",
+      "nama": "Rocky",
+      "jenis": "Anjing",
+      "usia": "2 Tahun",
+      "status": "Diadopsi"
+    },
+    {
+      "id": "HW003",
+      "nama": "Luna",
+      "jenis": "Kucing",
+      "usia": "6 Bulan",
+      "status": "Tersedia"
+    },
+    {
+      "id": "HW004",
+      "nama": "Milo",
+      "jenis": "Kucing",
+      "usia": "8 Bulan",
+      "status": "Tersedia"
+    }
+  ],
+  "adopters": [
+    {
+      "id": "AD001",
+      "namaLengkap": "Budi Santoso",
+      "noTelepon": "0812-3456-7890",
+      "alamat": "Bandung"
+    },
+    {
+      "id": "AD002",
+      "namaLengkap": "Siti Aminah",
+      "noTelepon": "0813-9876-5432",
+      "alamat": "Cimahi"
+    },
+    {
+      "id": "AD003",
+      "namaLengkap": "Andi Wijaya",
+      "noTelepon": "0856-1122-3344",
+      "alamat": "Bandung"
+    },
+    {
+      "id": "AD004",
+      "namaLengkap": "Rina Putri",
+      "noTelepon": "0878-5566-7788",
+      "alamat": "Sumedang"
+    }
+  ],
+  "adopsi": [
+    {
+      "id": "#001",
+      "hewanId": "HW001",
+      "namaHewan": "Bella",
+      "adopterId": "AD003",
+      "namaAdopter": "Andi Wijaya",
+      "status": "Menunggu",
+      "tanggalPengajuan": "2026-04-10"
+    },
+    {
+      "id": "#002",
+      "hewanId": "HW002",
+      "namaHewan": "Rocky",
+      "adopterId": "AD001",
+      "namaAdopter": "Budi Santoso",
+      "status": "Disetujui",
+      "tanggalPengajuan": "2026-04-08"
+    },
+    {
+      "id": "#003",
+      "hewanId": "HW003",
+      "namaHewan": "Luna",
+      "adopterId": "AD002",
+      "namaAdopter": "Siti Aminah",
+      "status": "Dibatalkan",
+      "tanggalPengajuan": "2026-04-09"
+    },
+    {
+      "id": "#004",
+      "hewanId": "HW004",
+      "namaHewan": "Milo",
+      "adopterId": "AD004",
+      "namaAdopter": "Rina Putri",
+      "status": "Menunggu",
+      "tanggalPengajuan": "2026-04-11"
+    }
+  ]
+}

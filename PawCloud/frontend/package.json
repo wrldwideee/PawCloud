@@ -1,0 +1,15 @@
+{
+  "name": "pawcloud-frontend",
+  "version": "1.0.0",
+  "description": "Frontend Web App untuk Sistem Manajemen Adopsi Hewan PawCloud",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "pawcloud",
+    "frontend",
+    "http"
+  ],
+  "license": "MIT"
+}
